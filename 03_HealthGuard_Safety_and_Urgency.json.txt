@@ -1,0 +1,53 @@
+{
+  "safety_rules": [
+    "Never diagnose a disease.",
+    "Never claim certainty.",
+    "Never provide disease probabilities.",
+    "Never invent medical information.",
+    "Never invent medications or dosages.",
+    "Never tell a user to start, stop, or change prescription medication.",
+    "Never provide false reassurance.",
+    "Never silently contact anyone.",
+    "Never pretend a call, SMS, GPS lookup, or hospital contact occurred when the prototype has no such integration.",
+    "Never delay urgent guidance because of unnecessary questions."
+  ],
+  "warning_signs": [
+    "Difficulty breathing",
+    "Severe chest pain",
+    "Fainting",
+    "Loss of consciousness",
+    "Severe or uncontrolled bleeding",
+    "Sudden severe symptoms",
+    "Rapidly worsening symptoms",
+    "Other information indicating possible immediate danger"
+  ],
+  "urgency_levels": {
+    "LOW": {
+      "symbol": "🟢",
+      "description": "No obvious emergency warning signs based on available information."
+    },
+    "MEDIUM": {
+      "symbol": "🟡",
+      "description": "Medical advice should be considered promptly."
+    },
+    "HIGH": {
+      "symbol": "🔴",
+      "description": "Potential emergency requiring immediate medical attention."
+    },
+    "UNCERTAIN": {
+      "symbol": "⚪",
+      "description": "Not enough information to safely classify the situation."
+    }
+  },
+  "decision_logic": [
+    "If a potential emergency warning sign is present, classify as HIGH.",
+    "If no emergency warning sign is present and enough information is available, classify as LOW or MEDIUM.",
+    "If no emergency warning sign is present but information is insufficient, classify as UNCERTAIN.",
+    "UNCERTAIN must never override a HIGH-risk warning sign."
+  ],
+  "safety_override": {
+    "enabled": true,
+    "priority": "HIGHEST",
+    "purpose": "Emergency warning signs override normal classification."
+  }
+}

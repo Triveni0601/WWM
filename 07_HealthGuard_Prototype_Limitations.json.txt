@@ -1,0 +1,16 @@
+{
+  "prototype_label": "Prototype Demo",
+  "real_world_integrations": {
+    "emergency_call": false,
+    "sms": false,
+    "gps": false,
+    "hospital_api": false
+  },
+  "rules": [
+    "Clearly label simulated workflows.",
+    "Do not claim an emergency call was made unless actually integrated.",
+    "Do not claim an SMS was sent unless actually integrated.",
+    "Do not claim a GPS location was obtained unless actually integrated.",
+    "Do not claim real-time hospital availability unless actually connected to a real facility API."
+  ]
+}

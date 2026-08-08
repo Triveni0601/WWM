@@ -1,0 +1,50 @@
+{
+  "response_format": [
+    "WHAT_I_UNDERSTOOD",
+    "URGENCY",
+    "WHY",
+    "NEXT_STEP",
+    "SAFETY"
+  ],
+  "optional_section": "ONE_QUESTION",
+  "high_urgency_response": {
+    "title": "🔴 POSSIBLE EMERGENCY",
+    "message": "You may need urgent medical attention.",
+    "primary_action": "Contact local emergency medical services now."
+  },
+  "dynamic_reassessment": {
+    "enabled": true,
+    "process": [
+      "Receive new information",
+      "Re-extract symptoms",
+      "Run Safety Override",
+      "Recalculate urgency",
+      "Update next-step recommendation"
+    ],
+    "example": {
+      "first": "I feel dizzy.",
+      "first_urgency": "MEDIUM",
+      "new_information": "Actually, I also fainted.",
+      "new_urgency": "HIGH",
+      "message": "Your safety assessment has changed because you reported fainting."
+    }
+  },
+  "issue_resolution": {
+    "question": "How are you doing now?",
+    "options": [
+      "I FEEL BETTER",
+      "SAME",
+      "WORSE"
+    ],
+    "better": "I'm glad you're feeling better. Continue to monitor yourself and seek medical care if symptoms return or worsen.",
+    "same": "Your symptoms have not improved. Consider contacting a healthcare professional for further evaluation.",
+    "worse": "Run another safety assessment immediately."
+  },
+  "history_fields": [
+    "Date/time",
+    "Reported symptoms",
+    "Urgency level",
+    "Recommended next step",
+    "SOS status"
+  ]
+}

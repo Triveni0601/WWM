@@ -1,0 +1,28 @@
+{
+  "emergency_demo": {
+    "state": "User is alone",
+    "input": "I suddenly have severe chest pain and I am having trouble breathing.",
+    "expected_urgency": "HIGH",
+    "expected_actions": [
+      "Contact local emergency medical services",
+      "Activate SOS",
+      "Share location if enabled",
+      "Find nearby emergency care"
+    ]
+  },
+  "dynamic_reassessment_demo": {
+    "first_input": "I feel dizzy.",
+    "first_urgency": "MEDIUM",
+    "new_input": "Actually, I also fainted.",
+    "new_urgency": "HIGH"
+  },
+  "multilingual_voice_demo": {
+    "language": "Telugu",
+    "input_method": "Voice",
+    "expected_behavior": "Understand the user's symptom description and respond in the selected language where supported."
+  },
+  "medication_demo": {
+    "action": "User enters an existing prescribed medication schedule.",
+    "expected_behavior": "Provide a reminder without changing or recommending medication."
+  }
+}

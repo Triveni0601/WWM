@@ -1,0 +1,58 @@
+{
+  "emergency_profile": {
+    "fields": [
+      "Emergency contact name",
+      "Emergency contact phone",
+      "Blood group",
+      "Known allergies",
+      "Existing conditions",
+      "Preferred hospital",
+      "Location sharing",
+      "Emergency assistance"
+    ],
+    "rule": "Only information explicitly entered by the user may be displayed."
+  },
+  "emergency_workflow": {
+    "authorization_required": true,
+    "activation_prompt": "Would you like to activate your emergency assistance plan?",
+    "actions": [
+      "Contact local emergency medical services",
+      "Activate SOS",
+      "Share location if enabled",
+      "Find nearby emergency care"
+    ],
+    "prototype_behavior": "Simulate unavailable real-world integrations and label them clearly as prototype/demo workflows."
+  },
+  "medication_reminders": {
+    "enabled": true,
+    "user_entered_only": true,
+    "fields": [
+      "Medication name",
+      "Dosage information",
+      "Time",
+      "Frequency"
+    ],
+    "actions": [
+      "Taken",
+      "Remind Me Later"
+    ],
+    "rules": [
+      "Only remind about information entered by the user.",
+      "Never recommend a new medication.",
+      "Never change a dosage.",
+      "Never tell the user to start medication.",
+      "Never tell the user to stop medication."
+    ]
+  },
+  "alone_mode": {
+    "enabled": true,
+    "high_urgency_behavior": [
+      "Highlight that the user is alone.",
+      "Prioritize emergency assistance.",
+      "Show emergency-services action.",
+      "Show authorized SOS action.",
+      "Show location sharing if enabled.",
+      "Show nearby emergency-care option."
+    ]
+  }
+}

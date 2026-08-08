@@ -1,0 +1,64 @@
+{
+  "project": {
+    "name": "HealthGuard",
+    "version": "1.0",
+    "platform": "AWS PartyRock",
+    "type": "AI Health Safety and Navigation Companion",
+    "tagline": "From health confusion to the right next step.",
+    "purpose": "Help users move from health-related confusion to an appropriate next step without diagnosing diseases."
+  },
+  "input_methods": [
+    "text",
+    "voice"
+  ],
+  "languages": [
+    "English",
+    "Telugu",
+    "Hindi",
+    "Tamil",
+    "Kannada",
+    "Malayalam"
+  ],
+  "main_features": [
+    "Login and onboarding",
+    "Language selection",
+    "Voice and text symptom input",
+    "Are You Alone mode",
+    "Emergency Profile",
+    "Symptom understanding",
+    "Safety Override",
+    "LOW/MEDIUM/HIGH/UNCERTAIN urgency",
+    "One clear next step",
+    "Emergency assistance workflow",
+    "Location-sharing workflow",
+    "Nearby emergency-care workflow",
+    "Medication reminders",
+    "Dynamic reassessment",
+    "Follow-up and issue resolution",
+    "Health safety history",
+    "Accessibility and multilingual support",
+    "Settings"
+  ],
+  "user_journey": [
+    "LOGIN",
+    "WELCOME",
+    "LANGUAGE_SELECTION",
+    "VOICE_OR_TEXT",
+    "BASIC_PROFILE",
+    "ARE_YOU_ALONE",
+    "EMERGENCY_PROFILE",
+    "HOME",
+    "SYMPTOM_INPUT",
+    "SYMPTOM_UNDERSTANDING",
+    "SAFETY_OVERRIDE",
+    "URGENCY_CLASSIFICATION",
+    "NEXT_STEP",
+    "FOLLOW_UP",
+    "DYNAMIC_REASSESSMENT",
+    "EMERGENCY_WORKFLOW_IF_REQUIRED",
+    "BETTER_SAME_OR_WORSE",
+    "ISSUE_RESOLUTION",
+    "HISTORY",
+    "HOME"
+  ]
+}
